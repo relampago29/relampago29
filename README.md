@@ -2,9 +2,10 @@
 
 ### Programador Full Stack | Lisboa, Portugal
 
-Desenvolvo sites e aplicações web de ponta a ponta: design da interface, frontend, backend, API, base de dados e publicação. Tenho formação profissional em Gestão e Programação de Sistemas Informáticos e experiência em contexto empresarial.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Tiago_Martins-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tiago-martins-075258273/)
+![Aberto a part-time](https://img.shields.io/badge/Aberto_a-part--time-2ea44f?style=for-the-badge)
 
-Neste momento estou aberto a oportunidades part-time.
+Desenvolvo sites e aplicações web de ponta a ponta: design da interface, frontend, backend, API, base de dados e publicação. Tenho formação profissional em Gestão e Programação de Sistemas Informáticos e experiência em contexto empresarial.
 
 ## O que tenho feito
 
@@ -14,12 +15,10 @@ Neste momento estou aberto a oportunidades part-time.
 
 ## Tecnologias
 
+![Tecnologias](https://skillicons.dev/icons?i=cs,dotnet,ts,js,nextjs,react,angular,php,firebase,tailwind,docker,cloudflare,git,swift)
+
 - **Backend:** C#, .NET, API em C# com Clean Architecture, PHP
 - **Frontend:** TypeScript, JavaScript, Next.js, React, Angular, Tailwind CSS
 - **Dados e infraestrutura:** Firebase, Docker, Windows Server, Cloudflare
 - **Ferramentas e método:** Git, CI/CD, Jira, desenvolvimento ágil
 - **Mobile:** Swift (projeto pessoal)
-
-## Contacto
-
-- LinkedIn: https://www.linkedin.com/in/tiago-martins-075258273/
